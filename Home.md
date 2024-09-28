@@ -9,10 +9,10 @@ Goldbach's Conjecture is as renowned as it is ancient. Although there is no defi
 ## 3-Algorithm
 The algorithm leverages a well-known result: for any prime number $p$, there exists an integer $k$, where $k \ge 1$, such that $p = 6k \pm 1$. In other words, every prime number, except for $2$ and $3$, lies adjacent to a multiple of $6$.
 
-Given any even number $ N$, greater than $6$ (since $ 4 = 2+2 $ and $6 = 3 +3 $), we calculate the quotient $ Q = N/6 $ and search for each prime, $P$, that satisfies $ P = 6 i \pm 1 $, where, $ i=1,...,Q $. If $P$ is prime, we then verify whether $F=N-P$ is also prime. If $F$ is prime, then $N = P + F $. If not, we increment 
+Given any even number $N$, greater than $6$ (since $4 = 2+2$ and $6 = 3 +3$), we calculate the quotient $Q = N/6$ and search for each prime, $P$, that satisfies $P = 6 i \pm 1$, where, $i=1,...,Q$. If $P$ is prime, we then verify whether $F=N-P$ is also prime. If $F$ is prime, then $N = P + F$. If not, we increment 
 $i$ and calculate the next possible value of $P$.
 
-If the algorithm reachs $ i= Q $ without finding both $P$ and $F$ as primes, it prints the message:
+If the algorithm reaches $i= Q$ without finding both $P$ and $F$ as primes, it prints the message:
 The number $N$ cannot be expressed as the sum of two prime numbers. In this case, you have just disproved the Goldbach's Conjecture. Congratulations! 
 
 ## 4-Conclusion
