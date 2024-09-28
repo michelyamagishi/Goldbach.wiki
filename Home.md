@@ -16,4 +16,4 @@ If the algorithm reaches $i= Q$ without finding both $P$ and $F$ as primes, it p
 The number $N$ cannot be expressed as the sum of two prime numbers. In this case, you have just disproved the Goldbach's Conjecture. Congratulations! 
 
 ## 4-Conclusion
-We have presented a novel approach to the problem of partitioning even numbers as the sum of two prime numbers. Although we are not specialists in number theory, we sincerely hope that our contribution may offer new insights into this nearly 300-year-old problem.
+We have presented a novel approach to the problem of partitioning even numbers as the sum of two prime numbers. Although we are not specialists in number theory, we sincerely hope that our contribution may offer new insights into this nearly 300-year-old problem. Notably, the overwhelming occurrence of twin primes in our findings suggests a potential relationship between Goldbach's conjecture and the twin prime conjecture (the conjecture that there are infinitely many twin primes). If Goldbach's conjecture holds true, this observation may also imply the truth of the twin prime conjecture.
