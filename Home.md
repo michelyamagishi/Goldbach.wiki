@@ -17,13 +17,13 @@ The number $N$ cannot be expressed as the sum of two prime numbers. In this case
 
 ## Remark
 	A periodic sequence derived from Goldbach prime numbers:
-	\[
+	$
 	a(n) \equiv a(n+3) \pmod{6},
-	\]
+	$
 	where \(n = 3, 4, 5, \ldots\) and 
-	\[
+	$$
 	a(n) = q - 2p,
-	\]
+	$$
 	with \(2n = p + q\), and \(p\) is the least prime such that \(q = 2n - p\) is also a prime number.
 
 
