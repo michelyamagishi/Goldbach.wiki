@@ -16,7 +16,7 @@ If the algorithm reaches $i= Q$ without finding both $P$ and $F$ as primes, it p
 The number $N$ cannot be expressed as the sum of two prime numbers. In this case, you have just disproved the Goldbach's Conjecture. Congratulations! 
 
 # Remark
-A periodic sequence derived from Goldbach prime numbers: $ a(n) \equiv a(n+3) \pmod{6},$ where $n = 3, 4, 5, \ldots$ and $ a(n) = q - 2p,$ with $2n = p + q$, and $p$ is the least prime such that $q = 2n - p$ is also a prime number.
+A periodic sequence derived from Goldbach prime numbers: $a(n) \equiv a(n+3) \pmod{6}$, where $n = 3, 4, 5, \ldots$ and $a(n) = q - 2p$, with $2n = p + q$, and $p$ is the least prime such that $q = 2n - p$ is also a prime number.
 
 
 ## 4-Conclusion
